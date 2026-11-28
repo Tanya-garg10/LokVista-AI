@@ -1,18 +1,14 @@
 # LokVista AI
 
-> **"Discover the India Beyond the Famous."**
+> **"Discover the India Beyond the Famous"**
 
 **LokVista AI** is a full-stack, AI-powered cultural, culinary, and hidden-destination tourism discovery platform for India. It combines a transparent 5-factor Python hybrid recommendation engine, server-side Gemini AI storytelling and itinerary generation, an interactive geographic map, a community moderation workflow, and a local artisan & homestay partner ecosystem.
-
----
 
 ## Tech Stack
 
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, Leaflet, Motion, Lucide React
 - **Backend:** Express.js, TypeScript (`tsx`), SQLite (`data/lokvista.db`)
 - **AI & Recommendations:** Google Gemini API (`@google/genai`) with Demo Mode fallback, Python 3 hybrid scoring engine (`python/recommendation_engine.py`)
-
----
 
 ## Core Modules
 
@@ -45,8 +41,6 @@
 7. **Local Business Portal**
    - Homestays, artisans, local guides, and food kitchens register listings, track engagement counts, select Free vs Partner Tier preferences, and receive direct traveller enquiries.
 
----
-
 ## Project Structure
 
 ```text
@@ -77,8 +71,6 @@ lokvista-ai/
 ├── tsconfig.json
 └── vite.config.ts
 ```
-
----
 
 ## Getting Started
 
@@ -134,8 +126,6 @@ npx tsx server/api.test.ts
 | **Traveller** | `aarav@lokvista.in` | `Traveler@2026` |
 | **Local Business / Artisan** | `meera.craft@lokvista.in` | `Artisan@2026` |
 | **Admin** | — | Set `ADMIN_PASSCODE` in `.env`, or use the **First-Run Admin Claim** tab in Sign In when no admin exists yet. |
-
----
 
 ## Key REST API Endpoints
 
